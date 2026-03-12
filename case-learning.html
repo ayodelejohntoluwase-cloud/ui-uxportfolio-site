@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Learning Ecosystem Case Study — How John Toluwase Ayodele architected a cross-platform educational platform serving 10,000+ students with adaptive learning paths and 98% accessibility score.">
+  <title>Digital Learning Ecosystem — Case Study | John Toluwase Ayodele</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
+
+<div class="ambient-bg" aria-hidden="true">
+  <div class="ambient-orb ambient-orb-1"></div>
+  <div class="ambient-orb ambient-orb-2"></div>
+  <div class="ambient-orb ambient-orb-3"></div>
+</div>
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<header class="header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="logo" aria-label="John Ayodele — Home">
+      <span class="logo-mark" aria-hidden="true">JA</span>
+      <span>John Ayodele</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+      <i class="fas fa-bars"></i>
+    </button>
+    <nav class="nav" id="main-nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html#projects" class="nav-link">Projects</a>
+      <a href="index.html#expertise" class="nav-link">Expertise</a>
+      <a href="index.html#experience" class="nav-link">Experience</a>
+      <a href="index.html#about" class="nav-link">About</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Switch to light mode">
+        <i class="fas fa-sun"></i>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+
+<!-- CASE HERO -->
+<section class="case-hero section" aria-label="Case study introduction">
+  <div class="container">
+    <div class="case-hero-content">
+      <a href="index.html#projects" class="case-back"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to All Projects</a>
+      <div class="project-category">Education Technology · 2018–2020</div>
+      <h1 class="hero-name" style="font-size: clamp(2.5rem, 5vw, 4rem); animation: fadeSlideUp 0.8s ease forwards;">Digital Learning<br><span class="gradient-text">Ecosystem</span></h1>
+      <p class="hero-title" style="animation: fadeSlideUp 0.8s ease 0.1s forwards; opacity:0;">Architecting a cross-platform educational ecosystem serving 10,000+ students with adaptive learning paths and accessibility-first design.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OVERVIEW META -->
+<section class="section" style="padding-top: 0;" aria-label="Project overview">
+  <div class="container">
+    <div class="case-overview reveal">
+      <div class="case-meta-card">
+        <label>Role</label>
+        <span>Lead UI/UX Designer</span>
+      </div>
+      <div class="case-meta-card">
+        <label>Duration</label>
+        <span>2018 – 2020 (2 years)</span>
+      </div>
+      <div class="case-meta-card">
+        <label>Team</label>
+        <span>2 Designers, 6 Engineers, 1 PM, 2 Educators</span>
+      </div>
+      <div class="case-meta-card">
+        <label>Tools</label>
+        <span>Figma, FlutterFlow, ProtoPie, Axure</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE CHALLENGE -->
+<section class="case-section" aria-label="The challenge">
+  <div class="container">
+    <h2 class="reveal">The Challenge</h2>
+    <p class="reveal">An educational institution serving over 10,000 students needed to transform their learning experience from a rigid, one-size-fits-all model to an adaptive, personalised platform that works across devices—including in low-connectivity environments common in developing regions.</p>
+    
+    <h3 class="reveal">Core Problems</h3>
+    <ul class="reveal">
+      <li><strong>Low completion rates:</strong> Only 32% of students completed their assigned courses, with most dropping off after week 2</li>
+      <li><strong>One-size-fits-all content:</strong> All students received identical learning paths regardless of skill level, learning style, or pace</li>
+      <li><strong>Connectivity constraints:</strong> 40% of students relied on intermittent mobile data, making streaming-dependent content inaccessible</li>
+      <li><strong>Accessibility exclusion:</strong> 8% of the student body had documented disabilities with zero accommodation in the existing system</li>
+      <li><strong>Educator blindness:</strong> Teachers had no real-time visibility into student progress, struggles, or engagement patterns</li>
+      <li><strong>Platform fragmentation:</strong> Students juggled 4 different apps for different aspects of their learning journey</li>
+    </ul>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section class="case-section" style="padding-top: 0;" aria-label="Research">
+  <div class="container">
+    <h2 class="reveal">Research & Discovery</h2>
+    <p class="reveal">I conducted a 6-week research sprint combining educational psychology frameworks with human-centred design methods.</p>
+
+    <h3 class="reveal">Research Methods</h3>
+    <ul class="reveal">
+      <li><strong>Student interviews (60+):</strong> Spanning age groups, ability levels, connectivity conditions, and learning preferences</li>
+      <li><strong>Educator workshops (12):</strong> Collaborative sessions mapping ideal teaching workflows and assessment needs</li>
+      <li><strong>Learning analytics audit:</strong> Analysed 2 years of LMS data to identify drop-off patterns, time-on-task, and content engagement</li>
+      <li><strong>Connectivity mapping:</strong> Surveyed network conditions across student locations to inform offline-first architecture</li>
+      <li><strong>Accessibility assessment:</strong> Evaluated needs of students with visual, auditory, motor, and cognitive disabilities</li>
+      <li><strong>Competitive benchmarking:</strong> Analysed 10 EdTech platforms (Coursera, Khan Academy, Duolingo, ClassDojo, etc.)</li>
+    </ul>
+
+    <h3 class="reveal">Key Insights</h3>
+    <div class="case-results reveal">
+      <div class="result-card">
+        <div class="result-value">32%</div>
+        <div class="result-label">Existing course completion rate</div>
+      </div>
+      <div class="result-card">
+        <div class="result-value">40%</div>
+        <div class="result-label">Students with poor connectivity</div>
+      </div>
+      <div class="result-card">
+        <div class="result-value">8%</div>
+        <div class="result-label">Students with disabilities</div>
+      </div>
+      <div class="result-card">
+        <div class="result-value">4 apps</div>
+        <div class="result-label">Fragmented student experience</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESIGN SOLUTION -->
+<section class="case-section" style="padding-top: 0;" aria-label="Design solution">
+  <div class="container">
+    <h2 class="reveal">Design Solution</h2>
+    
+    <h3 class="reveal">1. Adaptive Learning Paths</h3>
+    <p class="reveal">I designed a branching content architecture where the learning path dynamically adjusts based on student performance, pace, and preferences. Students aren't locked into a linear progression—they can explore topics that interest them while the system ensures foundational knowledge gaps are addressed.</p>
+    <ul class="reveal">
+      <li>Created visual learning maps showing progress, upcoming content, and alternative paths</li>
+      <li>Designed pre-assessment flows that place students at appropriate starting points</li>
+      <li>Built "checkpoint" micro-assessments that trigger path adjustments without disrupting flow</li>
+      <li>Implemented difficulty scaling with encouraging feedback at every level</li>
+    </ul>
+
+    <h3 class="reveal">2. Offline-First Architecture</h3>
+    <p class="reveal">Understanding that 40% of students faced connectivity challenges, I designed every feature to work offline-first. Content downloads intelligently, syncs when connected, and never loses student progress.</p>
+    <ul class="reveal">
+      <li>Designed smart download manager UI showing storage requirements and download priorities</li>
+      <li>Created offline mode indicator with clear sync status visibility</li>
+      <li>Built "lite content" versions for bandwidth-constrained environments (text + compressed images)</li>
+      <li>Designed conflict resolution UI for offline-modified content syncing</li>
+    </ul>
+
+    <h3 class="reveal">3. Real-Time Educator Dashboard</h3>
+    <p class="reveal">Teachers needed at-a-glance visibility into student progress with the ability to intervene early when students struggle. I designed a comprehensive analytics dashboard that surfaces actionable insights.</p>
+    <ul class="reveal">
+      <li>Class-level heatmap showing engagement and progress across all students</li>
+      <li>Individual student learning journey timeline with milestone tracking</li>
+      <li>"At Risk" early warning system highlighting students showing drop-off patterns</li>
+      <li>Quick intervention tools: send encouragement, adjust difficulty, schedule 1:1 session</li>
+      <li>Assignment creation wizard with accessibility checker built in</li>
+    </ul>
+
+    <h3 class="reveal">4. Accessibility-First Design System</h3>
+    <p class="reveal">This project deepened my commitment to accessibility as a core design principle. The design system was built from the ground up to accommodate diverse abilities.</p>
+    <ul class="reveal">
+      <li><strong>Visual:</strong> High contrast themes, adjustable font sizes, screen reader optimised content with proper heading hierarchy</li>
+      <li><strong>Auditory:</strong> All video content captioned, audio descriptions for visual content, visual indicators for all audio cues</li>
+      <li><strong>Motor:</strong> Full keyboard navigation, customisable touch target sizes, switch access compatibility</li>
+      <li><strong>Cognitive:</strong> Simplified language options, consistent navigation patterns, progress indicators reducing cognitive load</li>
+      <li><strong>Technical:</strong> ARIA live regions for dynamic content, proper form labelling, logical reading order for all content</li>
+    </ul>
+
+    <div class="case-gallery reveal">
+      <img src="https://www.genspark.ai/api/files/s/ALRyxku1" alt="Selected work portfolio display showing three major projects: Enterprise ERP Platform with 40% faster completion, AI Wellness Platform with 85% onboarding, and Digital Learning Ecosystem serving 10,000+ students with dashboard previews and educational content interfaces" loading="lazy">
+      <img src="https://www.genspark.ai/api/files/s/kiwcWnJj" alt="Expertise showcase featuring five glassmorphic cards highlighting Design Systems, Motion Design, Enterprise UX Architecture, AI-First Product Strategy, and WCAG 2.2 Accessibility with relevant icons and descriptions in a futuristic dark theme" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ACCESSIBILITY DEEP DIVE -->
+<section class="case-section" style="padding-top: 0;" aria-label="Accessibility standards">
+  <div class="container">
+    <h2 class="reveal">WCAG 2.2 & ISO 9241 Compliance</h2>
+    <p class="reveal">This project became a benchmark for educational platform accessibility, achieving a 98% compliance score through rigorous testing and iteration.</p>
+
+    <h3 class="reveal">Standards Implemented</h3>
+    <ul class="reveal">
+      <li><strong>WCAG 2.2 Level AA:</strong> All 50 success criteria met across Perceivable, Operable, Understandable, and Robust principles</li>
+      <li><strong>ISO 9241-110:</strong> Dialogue principles of suitability, self-descriptiveness, controllability, conformity, error tolerance, and learnability</li>
+      <li><strong>ISO 9241-171:</strong> Software accessibility guidance for assistive technology compatibility</li>
+      <li><strong>Section 508:</strong> US federal accessibility requirements for educational technology</li>
+    </ul>
+
+    <h3 class="reveal">Testing Methodology</h3>
+    <ul class="reveal">
+      <li>Automated testing with axe-core, WAVE, and Lighthouse (weekly CI/CD integration)</li>
+      <li>Manual testing with NVDA, JAWS, VoiceOver, and TalkBack screen readers</li>
+      <li>Keyboard-only navigation testing across all 80+ screens</li>
+      <li>User testing with 15 participants with diverse disabilities</li>
+      <li>Colour contrast verification using APCA and WCAG algorithms</li>
+    </ul>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section class="case-section" style="padding-top: 0;" aria-label="Results">
+  <div class="container">
+    <h2 class="reveal">Results & Impact</h2>
+    <p class="reveal">The platform launched to transformative results, measured over the first academic year:</p>
+
+    <div class="case-results reveal">
+      <div class="result-card">
+        <div class="result-value" data-count="10,000+">0</div>
+        <div class="result-label">Active Students</div>
+      </div>
+      <div class="result-card">
+        <div class="result-value" data-count="45%">0</div>
+        <div class="result-label">Completion Rate Increase</div>
+      </div>
+      <div class="result-card">
+        <div class="result-value" data-count="98%">0</div>
+        <div class="result-label">Accessibility Score</div>
+      </div>
+      <div class="result-card">
+        <div class="result-value" data-count="4→1">0</div>
+        <div class="result-label">Apps Consolidated</div>
+      </div>
+    </div>
+
+    <h3 class="reveal">Detailed Impact</h3>
+    <ul class="reveal">
+      <li><strong>Completion rates jumped from 32% to 77%</strong> — a 45 percentage point increase driven by adaptive paths and offline access</li>
+      <li><strong>Student satisfaction:</strong> Net Promoter Score of 72 (up from 23)</li>
+      <li><strong>Educator time savings:</strong> 30% reduction in administrative tasks through automated progress tracking</li>
+      <li><strong>Accessibility:</strong> 100% of students with disabilities reported being able to complete courses independently</li>
+      <li><strong>Offline usage:</strong> 35% of all learning sessions occurred offline, validating the architecture investment</li>
+      <li><strong>Platform consolidation:</strong> Eliminated 3 redundant applications, reducing licensing costs by $120K annually</li>
+    </ul>
+  </div>
+</section>
+
+<!-- KEY LEARNINGS -->
+<section class="case-section" style="padding-top: 0;" aria-label="Key learnings">
+  <div class="container">
+    <h2 class="reveal">Key Learnings</h2>
+    <ul class="reveal">
+      <li><strong>Offline-first isn't just about technology:</strong> Designing for intermittent connectivity forced us to create cleaner, more focused interfaces that benefited ALL users—not just those with poor connections</li>
+      <li><strong>Accessibility improves general usability:</strong> Features built for students with disabilities—like adjustable text sizes, simplified navigation, and progress indicators—were the most-used features across the entire student body</li>
+      <li><strong>Educators are users too:</strong> Investing equal design effort in the teacher dashboard was crucial. Without educator adoption, the student experience couldn't reach its potential</li>
+      <li><strong>Adaptive ≠ complicated:</strong> The most effective adaptive features were the simplest—automatic difficulty adjustment and personalised content ordering—not the complex branching scenarios we initially envisioned</li>
+    </ul>
+  </div>
+</section>
+
+<!-- NAVIGATION -->
+<section class="case-section" style="padding-top: 0;">
+  <div class="container">
+    <div class="case-nav">
+      <a href="case-wellness.html"><i class="fas fa-arrow-left" aria-hidden="true"></i> AI Wellness Platform</a>
+      <a href="index.html#projects">All Projects <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-copy">&copy; 2024–2026 John Toluwase Ayodele. Designed with ♥ and accessibility in mind.</div>
+      <div class="footer-badges"><span class="footer-badge">WCAG 2.2 AA</span><span class="footer-badge">ISO 9241</span></div>
+      <div class="footer-socials">
+        <a href="https://linkedin.com/in/johnayodele" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        <a href="mailto:ayodelejohntoluwase@gmail.com" class="footer-social" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
